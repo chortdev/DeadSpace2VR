@@ -21,6 +21,9 @@ Dead Space 2 belongs to its owner.
 
 ## Known issues (being fixed)
 
+- **MarkerPatch compatibility.** If you use MarkerPatch with Dead Space 2 VR,
+  use version **2.6.1**. Other versions can cause the mod to crash. See the
+  [MarkerPatch setup instructions](#windows-11-markerpatch).
 - **Low FPS even on strong PCs.** Gameplay often stays around 40–50 FPS. The
   limit is the CPU work of drawing two eyes, not the graphics card, so
   lowering the resolution does not help. 0.1.6 removes one large part of the
@@ -338,8 +341,8 @@ Space 2 does not start at all, even without this mod. That happens on CPUs with
 many cores, for example Intel 12th–14th gen.
 
 1. Download `MarkerPatch.zip` from the
-   [MarkerPatch releases](https://github.com/Wemino/MarkerPatch/releases) and
-   extract it into the game folder.
+   [MarkerPatch 2.6.1 release](https://github.com/Wemino/MarkerPatch/releases/tag/2.6.1)
+   and extract it into the game folder.
 2. Since 0.1.9 the mod sets these six lines to `0` in `MarkerPatch.ini` at
    every start (the original is kept as `MarkerPatch.ini.before-ds2pcvr`).
    On older versions open `MarkerPatch.ini` with Notepad, set them to `0`,
